@@ -6,19 +6,30 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "slicemachine": "start-slicemachine"
   },
   "dependencies": {
+    "@heroui/button": "^2.2.23",
+    "@heroui/react": "^2.8.1",
+    "@prismicio/client": "^7.18.0",
+    "@prismicio/next": "^2.0.1",
+    "@prismicio/react": "^3.2.1",
+    "framer-motion": "^12.23.6",
     "gsap": "^3.13.0",
     "next": "15.4.1",
+    "prismic": "^0.0.1",
+    "prismic-cli": "^4.2.3",
     "react": "19.1.0",
     "react-dom": "19.1.0"
   },
   "devDependencies": {
+    "@slicemachine/adapter-next": "^0.3.81",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "slice-machine-ui": "^2.17.1",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

@@ -1,11 +1,10 @@
 "use client";
 import Image from "next/image";
-import { Content } from "@/components/Content";
-import { Switch } from "@/components";
+import { FormARS, FormUSD, Switch } from "@/components";
 import { useState } from "react";
 
-export const Home = () => {
-  const [isARS, setIsARS] = useState(false);
+export const Home = ({ usdPriceExternal }: { usdPriceExternal: number }) => {
+  const [isARS, setIsARS] = useState(true);
   return (
     <div className="flex flex-col gap-4 items-center">
       <Image
@@ -18,8 +17,15 @@ export const Home = () => {
       />
 
       <div className="flex gap-4 items-center flex-col">
+        <h1 className="text-2xl font-bold">¿Qué operación deseas realizar?</h1>
         <Switch isARS={isARS} setIsARS={setIsARS} />
-        <Content isARS={isARS} />
+        <div className="w-full h-[65%]">
+          {isARS ? (
+            <FormARS usdPriceExternal={usdPriceExternal} />
+          ) : (
+            <FormUSD />
+          )}
+        </div>
       </div>
     </div>
   );

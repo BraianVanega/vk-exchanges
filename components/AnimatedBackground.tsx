@@ -108,7 +108,7 @@ export const AnimatedBackground = ({
       {/* Cursor follower */}
       <div
         ref={cursorRef}
-        className="fixed pointer-events-none z-10 w-10 h-10 rounded-full bg-green-400 opacity-50"
+        className="fixed pointer-events-none z-10 w-2 h-2 rounded-full bg-green-400 opacity-50"
         style={{
           filter: "blur(2px)",
           mixBlendMode: "screen",
