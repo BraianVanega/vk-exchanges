@@ -1,0 +1,27 @@
+{
+  "format": "custom",
+  "id": "wise_account",
+  "label": "Wise account",
+  "repeatable": false,
+  "status": true,
+  "json": {
+    "Main": {
+      "tipo_de_cuenta": {
+        "type": "Select",
+        "config": {
+          "label": "Tipo de cuenta",
+          "placeholder": "Email o Link",
+          "options": ["Wisetag o Email", "Link de pago"],
+          "default_value": "Wisetag o Email"
+        }
+      },
+      "email_or_link": {
+        "type": "Text",
+        "config": {
+          "label": "email or link",
+          "placeholder": ""
+        }
+      }
+    }
+  }
+}
