@@ -29,6 +29,31 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+          name="description"
+          content="VK-EXCHANGES, cambio de dólares a pesos, cambio a dólares físicos, cambio a pesos argentinos, cambio a dólares, cambio a pesos, cambio a dólares físicos, cambio a pesos argentinos"
+        />
+        <meta
+          name="keywords"
+          content="VK-EXCHANGES, cambio de dólares a pesos, cambio a dólares físicos, cambio a pesos argentinos, cambio a dólares, cambio a pesos, cambio a dólares físicos, cambio a pesos argentinos"
+        />
+        <meta name="author" content="VK-EXCHANGES" />
+        <meta name="robots" content="index, follow" />
+        <meta name="googlebot" content="index, follow" />
+        <meta name="google" content="notranslate" />
+        <meta name="google" content="notranslate" />
+        <link rel="icon" href="/images/logo.jpg" />
+        <title>VK-EXCHANGES</title>
+        <meta property="og:image" content="/images/logo.jpg" />
+        <meta property="og:title" content="VK-EXCHANGES" />
+        <meta property="og:description" content="VK-EXCHANGES" />
+        <meta property="og:url" content="https://vk-exchanges.vercel.app/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="es_ES" />
+        <meta property="og:site_name" content="VK-EXCHANGES" />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} ${dmSans.variable} antialiased`}
       >
