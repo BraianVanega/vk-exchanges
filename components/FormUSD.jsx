@@ -33,7 +33,7 @@ export const FormUSD = () => {
   };
 
   return (
-    <div className="w-full h-full flex flex-col gap-4 items-center min-h-[600px]">
+    <div className="w-full h-full flex flex-col gap-4 items-center md:min-h-[600px]">
       <p>
         Dejanos toda la info aquí abajo para que podamos coordinar el cambio.
       </p>

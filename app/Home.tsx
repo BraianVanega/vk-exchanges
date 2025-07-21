@@ -23,7 +23,9 @@ export const Home = ({
       />
 
       <div className="flex gap-4 items-center flex-col">
-        <h1 className="text-2xl font-bold">¿Qué operación deseas realizar?</h1>
+        <h1 className="text-2xl font-bold text-center">
+          ¿Qué operación deseas realizar?
+        </h1>
         <Switch isARS={isARS} setIsARS={setIsARS} />
         <div className="w-full h-[65%]">
           {isARS ? (

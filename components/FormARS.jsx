@@ -39,7 +39,7 @@ export const FormARS = ({ usdPriceExternal = 1100, wiseInfo }) => {
   const messageTopWapp = `Hola VK-EXCHANGES, mi nombre es ${name}, quiero cambiar ${amountToChange} USD por ${totalReceived} ARS. Mi CBU es ${cbu}. Abajo te adjunto el comprobante de Wise.`;
 
   return (
-    <div className="w-full h-full min-h-[600px]">
+    <div className="w-full h-full md:min-h-[600px]">
       <div className="flex flex-col gap-4 w-full items-center">
         <div className="flex flex-col gap-4 w-full items-center">
           <p className="text-2xl font-bold">
