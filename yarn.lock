@@ -3891,7 +3891,7 @@
     "@types/through" "*"
     rxjs "^7.2.0"
 
-"@types/mem-fs-editor@*":
+"@types/mem-fs-editor@*", "@types/mem-fs-editor@^10.0.1":
   version "10.0.1"
   resolved "https://registry.yarnpkg.com/@types/mem-fs-editor/-/mem-fs-editor-10.0.1.tgz#f2e672398f4702f68dbab2e4546d997637eb8de9"
   integrity sha512-x8YRuVyEsp7AwHXwnOwjsroItyadmXHi3qglNHbzdCr/X9ofOn4IcTZl6RHEKtBJcYXK6KzX2N98kNVhUefbSA==
@@ -3991,7 +3991,7 @@
     "@types/expect" "^1.20.4"
     "@types/node" "*"
 
-"@types/yeoman-environment@*":
+"@types/yeoman-environment@*", "@types/yeoman-environment@^4.0.0":
   version "4.0.0"
   resolved "https://registry.yarnpkg.com/@types/yeoman-environment/-/yeoman-environment-4.0.0.tgz#abe265f04b4a068470204145fb48f025b55849c9"
   integrity sha512-9R9WgizreQ0gy13H/NjCJap6eD0pO8JMqHUqH8cPu+rw8QKuLNAKOixSpKU6608wVKqakzwweTEIenP30idIVg==
@@ -8232,7 +8232,7 @@ media-typer@0.3.0:
   resolved "https://registry.yarnpkg.com/media-typer/-/media-typer-0.3.0.tgz#8710d7af0aa626f8fffa1ce00168545263255748"
   integrity sha512-dq+qelQ9akHpcOl/gUVRTxVIOkAJ1wR3QAvb4RsVjS8oVoFjDGTc679wJYmUmknUF5HwMLOgb5O+a3KxfWapPQ==
 
-mem-fs-editor@*, mem-fs-editor@^11.0.0, mem-fs-editor@^11.1.2:
+mem-fs-editor@*, mem-fs-editor@^11.0.0, mem-fs-editor@^11.1.2, mem-fs-editor@^11.1.4:
   version "11.1.4"
   resolved "https://registry.yarnpkg.com/mem-fs-editor/-/mem-fs-editor-11.1.4.tgz#ddfe705f3b0110cb96a40a3cad290ca21f0d1900"
   integrity sha512-Z4QX14Ev6eOVTuVSayS5rdiOua6C3gHcFw+n9Qc7WiaVTbC+H8b99c32MYGmbQN9UFHJeI/p3lf3LAxiIzwEmA==

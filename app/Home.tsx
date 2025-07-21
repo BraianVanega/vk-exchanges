@@ -3,7 +3,13 @@ import Image from "next/image";
 import { FormARS, FormUSD, Switch } from "@/components";
 import { useState } from "react";
 
-export const Home = ({ usdPriceExternal }: { usdPriceExternal: number }) => {
+export const Home = ({
+  usdPriceExternal,
+  wiseInfo,
+}: {
+  usdPriceExternal: number;
+  wiseInfo: any;
+}) => {
   const [isARS, setIsARS] = useState(true);
   return (
     <div className="flex flex-col gap-4 items-center">
@@ -21,7 +27,7 @@ export const Home = ({ usdPriceExternal }: { usdPriceExternal: number }) => {
         <Switch isARS={isARS} setIsARS={setIsARS} />
         <div className="w-full h-[65%]">
           {isARS ? (
-            <FormARS usdPriceExternal={usdPriceExternal} />
+            <FormARS usdPriceExternal={usdPriceExternal} wiseInfo={wiseInfo} />
           ) : (
             <FormUSD />
           )}
