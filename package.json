@@ -18,7 +18,7 @@
     "framer-motion": "^12.23.6",
     "gsap": "^3.13.0",
     "mem-fs-editor": "^11.1.4",
-    "next": "15.4.1",
+    "next": "15.4.10",
     "prismic": "^0.0.1",
     "prismic-cli": "^4.2.3",
     "react": "19.1.0",
